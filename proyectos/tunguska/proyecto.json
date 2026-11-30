@@ -1,0 +1,139 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-tunguska.mp4",
+ "keywords": [
+  "1908",
+  "siberia",
+  "mil",
+  "cráter",
+  "tunguska",
+  "calor",
+  "incendiaba",
+  "80",
+  "millones",
+  "londres",
+  "medianoche",
+  "19",
+  "kulik",
+  "meteorito",
+  "escalofriante",
+  "ramas",
+  "extraterrestre",
+  "agujero",
+  "negro",
+  "antimateria",
+  "tesla",
+  "giro",
+  "50",
+  "estalló",
+  "aire",
+  "cielo",
+  "esferas",
+  "meteoritos",
+  "ciudad",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "Un día de 1908, algo explotó sobre Siberia con la fuerza de mil bombas atómicas... y no dejó ni un cráter.",
+   "images": [
+    "clips/01.mp4"
+   ],
+   "spoken": "Un día de mil novecientos ocho, algo explotó sobre Siberia con la fuerza de mil bombas atómicas... y no dejó ni un cráter."
+  },
+  {
+   "text": "Fue el 30 de junio, cerca del río Tunguska, poco después de las 7 de la mañana.",
+   "images": [
+    "clips/02.mp4"
+   ],
+   "spoken": "Fue el treinta de junio, cerca del río Tunguska, poco después de las siete de la mañana."
+  },
+  {
+   "text": "Un testigo, a 60 kilómetros, sintió un calor tan fuerte que creyó que su camisa se incendiaba.",
+   "images": [
+    "clips/03.mp4"
+   ],
+   "spoken": "Un testigo, a sesenta kilómetros, sintió un calor tan fuerte que creyó que su camisa se incendiaba."
+  },
+  {
+   "text": "La onda expansiva derribó unos 80 millones de árboles en más de 2000 kilómetros cuadrados.",
+   "images": [
+    "clips/04.mp4"
+   ],
+   "spoken": "La onda expansiva derribó unos ochenta millones de árboles en más de dos mil kilómetros cuadrados."
+  },
+  {
+   "text": "Esa noche, en Londres, el cielo brillaba tanto que se podía leer el periódico a medianoche.",
+   "images": [
+    "clips/05.mp4"
+   ]
+  },
+  {
+   "text": "Pero nadie fue a investigar... hasta 19 años después.",
+   "images": [
+    "clips/06.mp4"
+   ],
+   "spoken": "Pero nadie fue a investigar... hasta diecinueve años después."
+  },
+  {
+   "text": "El científico Leonid Kulik llegó esperando encontrar un enorme meteorito.",
+   "images": [
+    "clips/07.mp4"
+   ]
+  },
+  {
+   "text": "Y encontró algo escalofriante: en el centro, los árboles seguían de pie... pero sin ramas.",
+   "images": [
+    "clips/08.mp4"
+   ]
+  },
+  {
+   "text": "Ni cráter. Ni roca espacial.",
+   "images": [
+    "clips/09.mp4"
+   ]
+  },
+  {
+   "text": "Las teorías: una nave extraterrestre, un mini agujero negro, antimateria... hasta un experimento de Nikola Tesla.",
+   "images": [
+    "clips/10.mp4",
+    "clips/11.mp4"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Una roca espacial de unos 50 metros entró en la atmósfera a decenas de miles de kilómetros por hora... y estalló en el aire, a unos 10 kilómetros de altura.",
+   "images": [
+    "clips/12.mp4"
+   ],
+   "spoken": "Una roca espacial de unos cincuenta metros entró en la atmósfera a decenas de miles de kilómetros por hora... y estalló en el aire, a unos diez kilómetros de altura."
+  },
+  {
+   "text": "Por eso no hay cráter: la explosión fue arriba, y aplastó el bosque desde el cielo.",
+   "images": [
+    "clips/13.mp4"
+   ]
+  },
+  {
+   "text": "Años después, en el suelo, se hallaron diminutas esferas con metales típicos de los meteoritos.",
+   "images": [
+    "clips/14.mp4"
+   ]
+  },
+  {
+   "text": "¿Y si hubiera caído sobre una ciudad? Sígueme para más enigmas.",
+   "images": [
+    "clips/15.mp4",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}
