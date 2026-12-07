@@ -1,0 +1,124 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-nochebuena.mp4",
+ "keywords": [
+  "roja",
+  "oscuridad",
+  "vendida",
+  "navidad",
+  "estados",
+  "unidos",
+  "nochebuena",
+  "méxico",
+  "aztecas",
+  "cuetlaxóchitl",
+  "teñir",
+  "medicina",
+  "leyenda",
+  "niña",
+  "rojas",
+  "1828",
+  "embajador",
+  "poinsett",
+  "poinsettia",
+  "apellido",
+  "milagro",
+  "mágica",
+  "truco",
+  "giro",
+  "hojas",
+  "flor",
+  "amarillos",
+  "12",
+  "diciembre",
+  "viveros",
+  "casa",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "Hay una planta que solo se pone roja si la dejas en completa oscuridad.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Y es la planta más vendida de la Navidad en Estados Unidos.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Es la Nochebuena... y nació en México.",
+   "images": [
+    "sc/03.png"
+   ]
+  },
+  {
+   "text": "Los aztecas la llamaban cuetlaxóchitl, y la usaban para teñir telas y como medicina.",
+   "images": [
+    "sc/04.png"
+   ]
+  },
+  {
+   "text": "Una leyenda mexicana cuenta que una niña pobre llevó unas ramas secas a la iglesia en Nochebuena... y se volvieron rojas.",
+   "images": [
+    "sc/05.png"
+   ]
+  },
+  {
+   "text": "En 1828, el embajador de Estados Unidos en México, Joel Poinsett, se la llevó a su país.",
+   "images": [
+    "sc/06.png"
+   ],
+   "spoken": "En mil ochocientos veintiocho, el embajador de Estados Unidos en México, Joel Poinsett, se la llevó a su país."
+  },
+  {
+   "text": "Por eso allá la llaman \"poinsettia\"... con su apellido.",
+   "images": [
+    "sc/07.png"
+   ]
+  },
+  {
+   "text": "Las teorías: un milagro, una planta mágica, un truco de los vendedores.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Lo rojo no son flores... son hojas. La flor de verdad son esos puntitos amarillos del centro.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "Y las hojas solo se pintan de rojo cuando las noches son largas, con más de 12 horas de oscuridad... justo en diciembre.",
+   "images": [
+    "sc/11.png"
+   ],
+   "spoken": "Y las hojas solo se pintan de rojo cuando las noches son largas, con más de doce horas de oscuridad... justo en diciembre."
+  },
+  {
+   "text": "Por eso los viveros las encierran en la oscuridad, para que lleguen rojas a Navidad.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Tú tienes una en casa? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}
