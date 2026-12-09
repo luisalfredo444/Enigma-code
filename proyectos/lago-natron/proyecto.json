@@ -1,0 +1,119 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-lago-natron.mp4",
+ "keywords": [
+  "lago",
+  "animales",
+  "estatuas",
+  "piedra",
+  "congelados",
+  "vivos",
+  "natron",
+  "tanzania",
+  "amoníaco",
+  "60",
+  "rojo",
+  "2013",
+  "asustó",
+  "maldición",
+  "veneno",
+  "giro",
+  "secan",
+  "sales",
+  "egipcios",
+  "momias",
+  "fotógrafo",
+  "colocó",
+  "asesino",
+  "flamencos",
+  "maldito",
+  "vida",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "En este lago, los animales se convierten en estatuas de piedra.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Pájaros, murciélagos... congelados para siempre en la orilla, como si siguieran vivos.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Es el lago Natron, en Tanzania, África.",
+   "images": [
+    "sc/03.png"
+   ]
+  },
+  {
+   "text": "Su agua es tan alcalina como el amoníaco, y puede llegar a 60 grados.",
+   "images": [
+    "sc/04.png"
+   ],
+   "spoken": "Su agua es tan alcalina como el amoníaco, y puede llegar a sesenta grados."
+  },
+  {
+   "text": "Y su color es rojo... por microbios que aman la sal.",
+   "images": [
+    "sc/05.png"
+   ]
+  },
+  {
+   "text": "En 2013, un fotógrafo publicó estas imágenes... y medio mundo se asustó.",
+   "images": [
+    "sc/06.png"
+   ],
+   "spoken": "En dos mil trece, un fotógrafo publicó estas imágenes... y medio mundo se asustó."
+  },
+  {
+   "text": "Las teorías: una maldición, un veneno que mata al instante, un lago que convierte en piedra.",
+   "images": [
+    "sc/07.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Los animales no se convierten en piedra: se secan y quedan cubiertos de sales.",
+   "images": [
+    "sc/09.png"
+   ]
+  },
+  {
+   "text": "Las mismas sales que usaban los egipcios para hacer momias.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "Y las poses... las puso el fotógrafo. Él mismo colocó los cuerpos para que parecieran vivos.",
+   "images": [
+    "sc/11.png"
+   ]
+  },
+  {
+   "text": "Lo más increíble: en este lago \"asesino\" nacen la mayoría de los flamencos enanos del mundo.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Lago maldito... o cuna de vida? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}

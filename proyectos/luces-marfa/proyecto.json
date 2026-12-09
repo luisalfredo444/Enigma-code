@@ -1,0 +1,123 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-luces-marfa.mp4",
+ "keywords": [
+  "texas",
+  "luces",
+  "flotan",
+  "nadie",
+  "marfa",
+  "esferas",
+  "dividen",
+  "color",
+  "desaparecen",
+  "vaquero",
+  "1883",
+  "apaches",
+  "nada",
+  "mirador",
+  "turistas",
+  "cazarlas",
+  "siguieron",
+  "festival",
+  "ovnis",
+  "fantasmas",
+  "gas",
+  "giro",
+  "2004",
+  "física",
+  "telescopios",
+  "faros",
+  "autos",
+  "espejismo",
+  "explicación",
+  "irías",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "En un desierto de Texas aparecen luces que flotan en la noche... y nadie sabe de dónde vienen.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Son las luces de Marfa: esferas brillantes que se dividen, cambian de color y desaparecen.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Según la leyenda, un vaquero las vio por primera vez en 1883.",
+   "images": [
+    "sc/03.png"
+   ],
+   "spoken": "Según la leyenda, un vaquero las vio por primera vez en mil ochocientos ochenta y tres."
+  },
+  {
+   "text": "Pensó que eran fogatas de los apaches... pero al día siguiente no encontró nada.",
+   "images": [
+    "sc/04.png"
+   ]
+  },
+  {
+   "text": "Hoy hay un mirador oficial junto a la carretera, y cada noche llegan turistas a cazarlas.",
+   "images": [
+    "sc/05.png"
+   ]
+  },
+  {
+   "text": "Algunos juran que las luces los siguieron con el auto.",
+   "images": [
+    "sc/06.png"
+   ]
+  },
+  {
+   "text": "Y hasta hacen un festival cada año en su honor.",
+   "images": [
+    "sc/07.png"
+   ]
+  },
+  {
+   "text": "Las teorías: ovnis, fantasmas de soldados, gas que sale de la tierra.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "En 2004, unos estudiantes de física las vigilaron varias noches con cámaras y telescopios.",
+   "images": [
+    "sc/10.png"
+   ],
+   "spoken": "En dos mil cuatro, unos estudiantes de física las vigilaron varias noches con cámaras y telescopios."
+  },
+  {
+   "text": "Descubrieron que la mayoría eran faros de autos en una carretera lejana... deformados por el aire del desierto, como un espejismo.",
+   "images": [
+    "sc/11.png"
+   ]
+  },
+  {
+   "text": "Aun así, algunas luces siguen sin explicación.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Tú irías a verlas? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}

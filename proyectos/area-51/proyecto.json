@@ -1,0 +1,131 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-area-51.mp4",
+ "keywords": [
+  "misteriosa",
+  "negó",
+  "51",
+  "nevada",
+  "vegas",
+  "letal",
+  "aviones",
+  "1947",
+  "roswell",
+  "disco",
+  "volador",
+  "globo",
+  "1989",
+  "lazar",
+  "extraterrestres",
+  "2019",
+  "millones",
+  "aliens",
+  "nadie",
+  "giro",
+  "2013",
+  "cia",
+  "u-2",
+  "espía",
+  "brillante",
+  "ovni",
+  "ovnis",
+  "secretos",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "Es la base militar más misteriosa del planeta... y durante décadas, el gobierno de Estados Unidos negó que existiera.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Se llama Área 51, en pleno desierto de Nevada, a unas dos horas de Las Vegas.",
+   "images": [
+    "sc/02.png"
+   ],
+   "spoken": "Se llama Área cincuenta y uno, en pleno desierto de Nevada, a unas dos horas de Las Vegas."
+  },
+  {
+   "text": "Sus letreros advierten que los guardias pueden usar fuerza letal.",
+   "images": [
+    "sc/03.png"
+   ]
+  },
+  {
+   "text": "Y sus trabajadores llegan cada día en aviones sin nombre que despegan de Las Vegas.",
+   "images": [
+    "sc/04.png"
+   ]
+  },
+  {
+   "text": "En 1947, en Roswell, Nuevo México, el ejército anunció que había recuperado un disco volador... y al día siguiente dijo que era un globo meteorológico.",
+   "images": [
+    "sc/05.png"
+   ],
+   "spoken": "En mil novecientos cuarenta y siete, en Roswell, Nuevo México, el ejército anunció que había recuperado un disco volador... y al día siguiente dijo que era un globo meteorológico."
+  },
+  {
+   "text": "En 1989, un hombre llamado Bob Lazar dijo en televisión que había trabajado ahí con naves extraterrestres.",
+   "images": [
+    "sc/06.png"
+   ],
+   "spoken": "En mil novecientos ochenta y nueve, un hombre llamado Bob Lazar dijo en televisión que había trabajado ahí con naves extraterrestres."
+  },
+  {
+   "text": "Y en 2019, más de 2 millones de personas se apuntaron en internet para asaltar el Área 51 y ver a los aliens.",
+   "images": [
+    "sc/07.png"
+   ],
+   "spoken": "Y en dos mil diecinueve, más de dos millones de personas se apuntaron en internet para asaltar el Área cincuenta y uno y ver a los aliens."
+  },
+  {
+   "text": "Llegaron unos pocos miles... y nadie entró.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "En 2013, documentos desclasificados de la CIA reconocieron por fin la base.",
+   "images": [
+    "sc/10.png"
+   ],
+   "spoken": "En dos mil trece, documentos desclasificados de la CIA reconocieron por fin la base."
+  },
+  {
+   "text": "Ahí se probaba el U-2, un avión espía que volaba más alto que cualquier avión comercial de la época.",
+   "images": [
+    "sc/11.png"
+   ],
+   "spoken": "Ahí se probaba el U dos, un avión espía que volaba más alto que cualquier avión comercial de la época."
+  },
+  {
+   "text": "Los pilotos de otros aviones veían un objeto brillante a una altura imposible... y lo reportaban como ovni.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "Según la propia CIA, muchos avistamientos de los años cincuenta y sesenta eran esos aviones.",
+   "images": [
+    "sc/13.png"
+   ]
+  },
+  {
+   "text": "¿Ovnis... o aviones secretos? Sígueme para más enigmas.",
+   "images": [
+    "sc/14.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}

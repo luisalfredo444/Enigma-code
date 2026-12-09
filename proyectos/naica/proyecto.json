@@ -1,0 +1,127 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-naica.mp4",
+ "keywords": [
+  "cueva",
+  "mata",
+  "10",
+  "cristales",
+  "gigantes",
+  "autobús",
+  "naica",
+  "chihuahua",
+  "300",
+  "2000",
+  "accidente",
+  "11",
+  "55",
+  "45",
+  "100%",
+  "enfriarse",
+  "hielo",
+  "alienígenas",
+  "misteriosa",
+  "viva",
+  "giro",
+  "solos",
+  "miles",
+  "2017",
+  "nasa",
+  "microbios",
+  "revivir",
+  "inundada",
+  "nadie",
+  "entrarías",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "Bajo el desierto de México hay una cueva que te mata en 10 minutos.",
+   "images": [
+    "sc/01.png"
+   ],
+   "spoken": "Bajo el desierto de México hay una cueva que te mata en diez minutos."
+  },
+  {
+   "text": "Y está llena de cristales gigantes... más grandes que un autobús.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Es la Cueva de los Cristales de Naica, en Chihuahua, a 300 metros bajo tierra.",
+   "images": [
+    "sc/03.png"
+   ],
+   "spoken": "Es la Cueva de los Cristales de Naica, en Chihuahua, a trescientos metros bajo tierra."
+  },
+  {
+   "text": "En el año 2000, unos mineros la encontraron por accidente.",
+   "images": [
+    "sc/04.png"
+   ],
+   "spoken": "En el año dos mil, unos mineros la encontraron por accidente."
+  },
+  {
+   "text": "Algunos cristales miden 11 metros y pesan hasta 55 toneladas.",
+   "images": [
+    "sc/05.png"
+   ],
+   "spoken": "Algunos cristales miden once metros y pesan hasta cincuenta y cinco toneladas."
+  },
+  {
+   "text": "Pero ahí dentro hace más de 45 grados, con casi 100% de humedad.",
+   "images": [
+    "sc/06.png"
+   ],
+   "spoken": "Pero ahí dentro hace más de cuarenta y cinco grados, con casi cien por ciento de humedad."
+  },
+  {
+   "text": "Tu cuerpo no puede enfriarse... por eso los científicos entraban con trajes llenos de hielo.",
+   "images": [
+    "sc/07.png"
+   ]
+  },
+  {
+   "text": "Las teorías: cristales alienígenas, una energía misteriosa, una cueva viva.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Los cristales crecieron solos, en agua caliente, durante cientos de miles de años.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "Y en 2017, una científica de la NASA anunció algo increíble: microbios atrapados dentro de los cristales... que lograron revivir.",
+   "images": [
+    "sc/11.png"
+   ],
+   "spoken": "Y en dos mil diecisiete, una científica de la NASA anunció algo increíble: microbios atrapados dentro de los cristales... que lograron revivir."
+  },
+  {
+   "text": "Hoy la cueva está inundada otra vez, y nadie puede entrar.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Tú entrarías? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}

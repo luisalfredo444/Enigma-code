@@ -1,0 +1,126 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-krampus.mp4",
+ "keywords": [
+  "santa",
+  "gemelo",
+  "malvado",
+  "cazar",
+  "niños",
+  "krampus",
+  "cabra",
+  "demonio",
+  "cuernos",
+  "lengua",
+  "garra",
+  "leyenda",
+  "5",
+  "nicolás",
+  "buenos",
+  "malos",
+  "varas",
+  "saco",
+  "aterrador",
+  "prohibió",
+  "austria",
+  "teorías",
+  "pagano",
+  "iglesia",
+  "giro",
+  "desapareció",
+  "cadenas",
+  "krampuslauf",
+  "turistas",
+  "alpes",
+  "estados",
+  "unidos",
+  "atreverías",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "En Europa, Santa Claus tiene un gemelo malvado... y cada diciembre sale a cazar niños.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Se llama Krampus: mitad cabra, mitad demonio, con cuernos y una lengua larguísima.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Su nombre vendría de la palabra alemana \"krampen\", que significa garra.",
+   "images": [
+    "sc/03.png"
+   ]
+  },
+  {
+   "text": "Según la leyenda, la noche del 5 de diciembre visita las casas junto a San Nicolás.",
+   "images": [
+    "sc/04.png"
+   ],
+   "spoken": "Según la leyenda, la noche del cinco de diciembre visita las casas junto a San Nicolás."
+  },
+  {
+   "text": "San Nicolás premia a los niños buenos... y Krampus se encarga de los malos.",
+   "images": [
+    "sc/05.png"
+   ]
+  },
+  {
+   "text": "Los azota con varas y los mete en un saco para llevárselos.",
+   "images": [
+    "sc/06.png"
+   ]
+  },
+  {
+   "text": "Era tan aterrador que en los años 30, el gobierno de Austria lo prohibió.",
+   "images": [
+    "sc/07.png"
+   ],
+   "spoken": "Era tan aterrador que en los años treinta, el gobierno de Austria lo prohibió."
+  },
+  {
+   "text": "Las teorías: un demonio real, un dios pagano antiguo, un castigo inventado por la Iglesia.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Krampus nunca desapareció... hoy cientos de personas se disfrazan de él y corren por las calles con cadenas y cencerros.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "Se llama Krampuslauf, la carrera de Krampus, y miles de turistas viajan a los Alpes solo para verla.",
+   "images": [
+    "sc/11.png"
+   ]
+  },
+  {
+   "text": "Y ahora la tradición ya llegó a Estados Unidos.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Te atreverías a verlo? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}

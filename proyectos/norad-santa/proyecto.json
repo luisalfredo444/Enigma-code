@@ -1,0 +1,123 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-norad-santa.mp4",
+ "keywords": [
+  "24",
+  "ejército",
+  "objeto",
+  "imposible",
+  "planeta",
+  "noche",
+  "nadie",
+  "norad",
+  "1955",
+  "guerra",
+  "fría",
+  "secreto",
+  "emergencias",
+  "coronel",
+  "peor",
+  "niño",
+  "espía",
+  "broma",
+  "enemigo",
+  "giro",
+  "sears",
+  "mal",
+  "secreta",
+  "santa",
+  "claus",
+  "colgar",
+  "trineo",
+  "nochebuena",
+  "millones",
+  "rastreado",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "Cada 24 de diciembre, el ejército de Estados Unidos rastrea un objeto que vuela a una velocidad imposible.",
+   "images": [
+    "sc/01.png"
+   ],
+   "spoken": "Cada veinticuatro de diciembre, el ejército de Estados Unidos rastrea un objeto que vuela a una velocidad imposible."
+  },
+  {
+   "text": "Recorre el planeta entero en una sola noche... y nadie puede detenerlo.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Lo vigila NORAD, el comando que protege el cielo de Estados Unidos y Canadá.",
+   "images": [
+    "sc/03.png"
+   ]
+  },
+  {
+   "text": "Y todo empezó en 1955, en plena Guerra Fría.",
+   "images": [
+    "sc/04.png"
+   ],
+   "spoken": "Y todo empezó en mil novecientos cincuenta y cinco, en plena Guerra Fría."
+  },
+  {
+   "text": "En una base militar sonó un teléfono secreto, una línea solo para emergencias.",
+   "images": [
+    "sc/05.png"
+   ]
+  },
+  {
+   "text": "El coronel Harry Shoup contestó, preparado para lo peor.",
+   "images": [
+    "sc/06.png"
+   ]
+  },
+  {
+   "text": "Pero del otro lado... se escuchó la voz de un niño.",
+   "images": [
+    "sc/07.png"
+   ]
+  },
+  {
+   "text": "Las teorías: un espía, una broma, una prueba del enemigo.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Un anuncio de Sears había impreso mal un número de teléfono... y era el de la línea secreta.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "El niño solo quería hablar con Santa Claus. Y el coronel, en lugar de colgar, le dijo por dónde iba el trineo.",
+   "images": [
+    "sc/11.png"
+   ]
+  },
+  {
+   "text": "Desde entonces, cada Nochebuena, NORAD rastrea a Santa... y millones de personas lo siguen en vivo.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Tú lo has rastreado? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}

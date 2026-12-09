@@ -1,0 +1,127 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-zona-silencio.mp4",
+ "keywords": [
+  "méxico",
+  "radios",
+  "brújulas",
+  "locas",
+  "silencio",
+  "durango",
+  "chihuahua",
+  "coahuila",
+  "1970",
+  "cohete",
+  "unidos",
+  "athena",
+  "utah",
+  "radiactiva",
+  "toneladas",
+  "allende",
+  "tierra",
+  "imán",
+  "portal",
+  "extraterrestre",
+  "giro",
+  "ingeniero",
+  "señal",
+  "mapimí",
+  "ninguna",
+  "hierro",
+  "vida",
+  "tortuga",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "En el desierto del norte de México hay un lugar donde, dicen, las radios se apagan y las brújulas se vuelven locas.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Lo llaman la Zona del Silencio, entre Durango, Chihuahua y Coahuila.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "En 1970, un cohete de Estados Unidos se desvió de su ruta... y cayó justo ahí.",
+   "images": [
+    "sc/03.png"
+   ],
+   "spoken": "En mil novecientos setenta, un cohete de Estados Unidos se desvió de su ruta... y cayó justo ahí."
+  },
+  {
+   "text": "Era un cohete Athena, lanzado desde Utah hacia Nuevo México.",
+   "images": [
+    "sc/04.png"
+   ]
+  },
+  {
+   "text": "Llevaba una pequeña carga radiactiva, y los estadounidenses llegaron a buscarlo.",
+   "images": [
+    "sc/05.png"
+   ]
+  },
+  {
+   "text": "Abrieron un camino en pleno desierto y se llevaron toneladas de tierra.",
+   "images": [
+    "sc/06.png"
+   ]
+  },
+  {
+   "text": "Poco antes, en 1969, en Chihuahua había caído el meteorito Allende, con granos más antiguos que la Tierra.",
+   "images": [
+    "sc/07.png"
+   ],
+   "spoken": "Poco antes, en mil novecientos sesenta y nueve, en Chihuahua había caído el meteorito Allende, con granos más antiguos que la Tierra."
+  },
+  {
+   "text": "Las teorías: un imán gigante bajo la arena, un portal, una base extraterrestre.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "El nombre lo puso un ingeniero en los años sesenta, porque su radio no tenía señal... en medio de la nada.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "Los científicos de la reserva de Mapimí trabajan ahí desde hace décadas, y no han encontrado ninguna anomalía.",
+   "images": [
+    "sc/11.png"
+   ]
+  },
+  {
+   "text": "Hay rocas con hierro que pueden mover una brújula... y nada más.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "Lo que sí hay es un desierto lleno de vida, con la tortuga más grande de Norteamérica.",
+   "images": [
+    "sc/13.png"
+   ]
+  },
+  {
+   "text": "¿Tú irías a la Zona del Silencio? Sígueme para más enigmas.",
+   "images": [
+    "sc/14.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}
