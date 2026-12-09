@@ -1,0 +1,120 @@
+{
+ "voice": "voz.mp3",
+ "music": "../../audio/musica-detective.mp3",
+ "music_volume": 0.5,
+ "whoosh": "../../audio/whoosh.mp3",
+ "out": "../../short-nieve-roja.mp4",
+ "keywords": [
+  "nieve",
+  "roja",
+  "sangrara",
+  "california",
+  "colorado",
+  "sandía",
+  "2,000",
+  "aristóteles",
+  "1818",
+  "ártico",
+  "groenlandia",
+  "escaladores",
+  "comerla",
+  "rojo",
+  "sangre",
+  "meteoritos",
+  "química",
+  "giro",
+  "vivo",
+  "alga",
+  "microscópica",
+  "verde",
+  "protector",
+  "solar",
+  "derrite",
+  "calentamiento",
+  "pisarías",
+  "enigmas"
+ ],
+ "lines": [
+  {
+   "text": "En las montañas de Estados Unidos hay nieve que se vuelve roja... como si sangrara.",
+   "images": [
+    "sc/01.png"
+   ]
+  },
+  {
+   "text": "Aparece en las cumbres de California y Colorado, cuando llega el calor.",
+   "images": [
+    "sc/02.png"
+   ]
+  },
+  {
+   "text": "Y dicen que huele a sandía.",
+   "images": [
+    "sc/03.png"
+   ]
+  },
+  {
+   "text": "Hace más de 2,000 años, Aristóteles ya escribió sobre la nieve roja.",
+   "images": [
+    "sc/04.png"
+   ],
+   "spoken": "Hace más de dos mil años, Aristóteles ya escribió sobre la nieve roja."
+  },
+  {
+   "text": "En 1818, unos exploradores del Ártico la encontraron en Groenlandia... y no podían creerlo.",
+   "images": [
+    "sc/05.png"
+   ],
+   "spoken": "En mil ochocientos dieciocho, unos exploradores del Ártico la encontraron en Groenlandia... y no podían creerlo."
+  },
+  {
+   "text": "Los escaladores la llaman nieve de sandía... pero nadie se atreve a comerla.",
+   "images": [
+    "sc/06.png"
+   ]
+  },
+  {
+   "text": "Si la pisas, tus botas quedan manchadas de rojo.",
+   "images": [
+    "sc/07.png"
+   ]
+  },
+  {
+   "text": "Las teorías: sangre de animales, polvo de meteoritos, contaminación química.",
+   "images": [
+    "sc/08.png"
+   ]
+  },
+  {
+   "text": "Pero aquí viene el giro.",
+   "images": [
+    "../comun/clips/giro.mp4"
+   ]
+  },
+  {
+   "text": "Es un ser vivo: un alga microscópica que vive dentro de la nieve.",
+   "images": [
+    "sc/10.png"
+   ]
+  },
+  {
+   "text": "Es verde... pero se cubre con un pigmento rojo, como un protector solar, para no quemarse con el sol.",
+   "images": [
+    "sc/11.png"
+   ]
+  },
+  {
+   "text": "Y hay un problema: la nieve roja se derrite más rápido... y con el calentamiento, podría aparecer cada vez más.",
+   "images": [
+    "sc/12.png"
+   ]
+  },
+  {
+   "text": "¿Tú la pisarías? Sígueme para más enigmas.",
+   "images": [
+    "sc/13.png",
+    "../comun/clips/despedida.mp4"
+   ]
+  }
+ ]
+}
