@@ -128,6 +128,13 @@ def hook_end(words):
     return words[min(len(words) - 1, 10)]["e"]
 
 
+def nearest_cut(video, t, win=1.0):
+    from scenedetect import detect, AdaptiveDetector
+    cuts = [c[0].seconds for c in detect(video, AdaptiveDetector(adaptive_threshold=2.5, min_scene_len=4))[1:]]
+    near = [c for c in cuts if abs(c - t) <= win]
+    return min(near, key=lambda c: abs(c - t)) if near else None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("inp"); ap.add_argument("out")
@@ -136,6 +143,8 @@ def main():
     ap.add_argument("--no-transition", action="store_true")
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--model", default="small")
+    ap.add_argument("--target-wps", type=float, default=3.1, help="velocidad de voz objetivo (ref4: 3.1); 0 = no acelerar")
+    ap.add_argument("--max-speed", type=float, default=1.15)
     a = ap.parse_args()
     wd = a.workdir or os.path.splitext(a.out)[0] + "_work"
     os.makedirs(wd, exist_ok=True)
@@ -165,6 +174,18 @@ def main():
          "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k", cut])
     for x in words:
         x["s"], x["e"] = remap(x["s"], rs), remap(x["e"], rs)
+    wps = len(words) / max(0.1, words[-1]["e"] - words[0]["s"])
+    speed = 1.0
+    if a.target_wps and wps < a.target_wps:
+        speed = round(min(a.max_speed, a.target_wps / wps), 3)
+    if speed > 1.0:
+        fast = f"{wd}/fast.mp4"
+        run(["ffmpeg", "-v", "error", "-y", "-i", cut, "-filter_complex",
+             f"[0:v]setpts=PTS/{speed},fps={FPS}[v];[0:a]atempo={speed}[a]", "-map", "[v]", "-map", "[a]",
+             "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k", fast])
+        cut = fast
+        for x in words:
+            x["s"], x["e"] = x["s"] / speed, x["e"] / speed
     json.dump({"lang": lang, "ranges": rs, "words": words}, open(f"{wd}/words.json", "w"), ensure_ascii=False, indent=0)
 
     # 4. subtítulos
@@ -173,25 +194,28 @@ def main():
 
     # 5. transición del gancho + subtítulos, 6. audio
     T = hook_end(words)
+    T = nearest_cut(cut, T) or T
     t0, t1 = T - TRANS_DUR / 2, T + TRANS_DUR / 2
     if a.no_transition:
         vf = f"[0:v]null[base];"
     else:
         # zoom que crece de 1.0 a 1.35 con desenfoque de movimiento dentro de la ventana
+        # zoom que crece 1.0 -> 1.6 con desenfoque fuerte y estela vertical (ref4: 3.30 s, 7 fotogramas)
+        D = TRANS_DUR
         vf = (f"[0:v]split[m][z];"
               f"[z]trim={t0:.3f}:{t1:.3f},setpts=PTS-STARTPTS,"
-              f"scale=w='{W}*1.35':h='{H}*1.35',crop={W}:{H},gblur=sigma=14:sigmaV=4,"
+              f"zoompan=z='1+0.4*sin(PI*(in+0.5)/{round(D*FPS)})':d=1:x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':s={W}x{H}:fps={FPS},"
+              f"avgblur=sizeX=4:sizeY=60,tmix=frames=2,"
               f"setpts=PTS+{t0:.3f}/TB[zb];"
               f"[m][zb]overlay=enable='between(t,{t0:.3f},{t1:.3f})':eof_action=pass[base];")
     fontdir = os.path.abspath(FONT_DIR)
     vf += f"[base]ass={ass}:fontsdir={fontdir}[vo]"
-    af = (f"acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=6,"
-          f"loudnorm=I={TARGET_LUFS}:TP=-1.0:LRA=4")
+    af = f"loudnorm=I={TARGET_LUFS}:TP=-1.0:LRA=4"
     run(["ffmpeg", "-v", "error", "-y", "-i", cut, "-filter_complex", vf, "-map", "[vo]", "-map", "0:a",
          "-af", af, "-r", str(FPS), "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", a.out])
     print(json.dumps({"out": a.out, "lang": lang, "words": len(words), "kept_ranges": len(rs),
-                      "dur_in": round(dur, 2), "dur_out": round(probe_dur(a.out), 2), "hook_end": round(T, 2)}))
+                      "dur_in": round(dur, 2), "dur_out": round(probe_dur(a.out), 2), "hook_end": round(T, 2), "speed": speed}))
 
 
 if __name__ == "__main__":

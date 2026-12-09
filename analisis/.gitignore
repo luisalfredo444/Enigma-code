@@ -3,3 +3,5 @@ refs/
 test/*.mp4
 test/*_work/
 test/*.ass
+mio/*.mp4
+mio/*_work/
