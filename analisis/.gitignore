@@ -1,2 +1,5 @@
 refs/
 **/audio.wav
+test/*.mp4
+test/*_work/
+test/*.ass
