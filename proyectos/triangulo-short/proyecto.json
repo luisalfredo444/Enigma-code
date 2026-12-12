@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-triangulo-negro.mp4",
+"keywords":["pentágono","triángulo","negro","silencioso","tres","restos","marcas","118","70","globos","extraterrestre","datos","enigmas"],
+"lines":[
+{"text":"El Pentágono publicó un archivo que no puede explicar: un triángulo negro.","images":["sc/01.png"]},
+{"text":"Agentes federales lo vieron de noche: negro mate, y totalmente silencioso.","images":["sc/02.png"]},
+{"text":"Flotó 20 segundos… y bajó a un cañón en apenas tres.","spoken":"Flotó veinte segundos… y bajó a un cañón en apenas tres.","images":["sc/03.png"]},
+{"text":"A la mañana siguiente: ni restos, ni marcas.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["../comun/clips/giro.mp4"]},
+{"text":"De 118 casos que el Pentágono resolvió en 2024, 70% eran globos.","spoken":"De ciento dieciocho casos que el Pentágono resolvió en dos mil veinticuatro, setenta por ciento eran globos.","images":["sc/06.png"]},
+{"text":"Sin resolver no significa extraterrestre: significa que faltan datos.","images":["sc/07.png"]},
+{"text":"¿Tú qué crees que vieron? Sígueme para más enigmas.","images":["sc/08.png","../comun/clips/despedida.mp4"]}
+]}
