@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-estrella-belen.mp4",
+"keywords":["belén","tres","sospechosos","kepler","júpiter","saturno","venus","gigante","cometa","luna","aries","judea","rey","enigmas"],
+"lines":[
+{"text":"¿Qué brilló realmente en el cielo de Belén? La ciencia tiene tres sospechosos.","images":["sc/01.png"]},
+{"text":"Kepler calculó que en el año 7 antes de Cristo, Júpiter y Saturno se juntaron tres veces.","spoken":"Kepler calculó que en el año siete antes de Cristo, Júpiter y Saturno se juntaron tres veces.","images":["sc/02.png"]},
+{"text":"En el año 2 antes de Cristo, Venus y Júpiter parecieron una sola estrella gigante.","spoken":"En el año dos antes de Cristo, Venus y Júpiter parecieron una sola estrella gigante.","images":["sc/03.png"]},
+{"text":"Y astrónomos chinos registraron un cometa en el 5 antes de Cristo","spoken":"Y astrónomos chinos registraron un cometa en el cinco antes de Cristo.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["../comun/clips/giro.mp4"]},
+{"text":"En el 6 antes de Cristo, la Luna tapó a Júpiter en Aries, el signo de Judea.","spoken":"En el seis antes de Cristo, la Luna tapó a Júpiter en Aries, el signo de Judea.","images":["sc/06.png"]},
+{"text":"Para un sabio, eso decía: nació un rey. Y casi nadie más lo notó.","images":["sc/07.png"]},
+{"text":"¿Tú qué crees que vieron los Reyes Magos? Sígueme para más enigmas.","images":["sc/08.png","../comun/clips/despedida.mp4"]}
+]}
