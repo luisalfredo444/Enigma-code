@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-newgrange.mp4",
+"keywords":["tumba","5000","ilumina","newgrange","pirámides","19","oscuridad","solsticio","sol","17","telescopios","metal","escritura","enigmas"],
+"lines":[
+{"text":"Hay una tumba de 5000 años que, solo unos días al año, se ilumina por dentro.","spoken":"Hay una tumba de cinco mil años que, solo unos días al año, se ilumina por dentro.","images":["sc/01.png"]},
+{"text":"Se llama Newgrange, en Irlanda. Es más antigua que las pirámides de Egipto.","images":["sc/02.png"]},
+{"text":"Su pasillo mide 19 metros, y adentro reina la oscuridad total.","spoken":"Su pasillo mide diecinueve metros, y adentro reina la oscuridad total.","images":["sc/03.png"]},
+{"text":"Pero aquí viene el giro.","images":["../comun/clips/giro.mp4"]},
+{"text":"En el amanecer del solsticio de invierno, la noche más larga del año, un rayo de sol entra por una ventanita sobre la puerta.","images":["sc/05.png"]},
+{"text":"Recorre todo el pasillo, y alumbra la cámara durante unos 17 minutos.","spoken":"Recorre todo el pasillo, y alumbra la cámara durante unos diecisiete minutos.","images":["sc/06.png"]},
+{"text":"Sus constructores lo calcularon sin telescopios, sin metal y sin escritura.","images":["sc/07.png"]},
+{"text":"¿Cómo crees que lo lograron? Sígueme para más enigmas.","images":["sc/08.png","../comun/clips/despedida.mp4"]}
+]}
