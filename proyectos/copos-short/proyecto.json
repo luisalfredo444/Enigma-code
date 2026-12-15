@@ -1,0 +1,11 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-copos.mp4",
+"keywords":["copos","iguales","bentley","5000","seis","ninguno","idénticos","wisconsin","simples","nunca","distintos","enigmas"],
+"lines":[
+{"text":"Dicen que no existen dos copos de nieve iguales. ¿Será cierto?","images":["sc/01.png"]},
+{"text":"En 1885, Wilson Bentley fotografió su primer copo… y luego más de 5000.","spoken":"En mil ochocientos ochenta y cinco, Wilson Bentley fotografió su primer copo… y luego más de cinco mil.","images":["sc/02.png"]},
+{"text":"Todos tenían seis puntas, y ninguno era igual.","images":["sc/03.png"]},
+{"text":"Pero aquí viene el giro.","images":["../comun/clips/giro.mp4"]},
+{"text":"En 1988, la científica Nancy Knight reportó dos cristales idénticos, de una tormenta en Wisconsin.","spoken":"En mil novecientos ochenta y ocho, la científica Nancy Knight reportó dos cristales idénticos, de una tormenta en Wisconsin.","images":["sc/05.png"]},
+{"text":"Eran cristales simples. Los copos grandes y ramificados casi nunca se repiten.","images":["sc/06.png"]},
+{"text":"¿Tú creías que todos eran distintos? Sígueme para más enigmas.","images":["sc/07.png","../comun/clips/despedida.mp4"]}
+]}
