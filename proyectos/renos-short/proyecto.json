@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-renos.mp4",
+"keywords":["renos","superpoder","ojos","color","dorados","azules","ultravioleta","invisible","oscuridad","comprime","azul","luz","nieve","enigmas"],
+"lines":[
+{"text":"Los renos de Santa tienen un superpoder real: sus ojos cambian de color.","images":["sc/01.png"]},
+{"text":"En verano, brillan dorados. En invierno… se vuelven azules.","images":["sc/02.png"]},
+{"text":"Y además, pueden ver luz ultravioleta, algo invisible para nosotros.","images":["sc/03.png"]},
+{"text":"Pero aquí viene el giro.","images":["../comun/clips/giro.mp4"]},
+{"text":"En el Ártico, el invierno es casi pura oscuridad durante meses.","images":["sc/05.png"]},
+{"text":"Sus pupilas se quedan tan abiertas que el fondo del ojo se comprime, y empieza a reflejar luz azul.","images":["sc/06.png"]},
+{"text":"Así atrapan más luz, y con el ultravioleta encuentran su comida en la nieve.","images":["sc/07.png"]},
+{"text":"¿Sabías esto de los renos? Sígueme para más enigmas.","images":["sc/08.png","../comun/clips/despedida.mp4"]}
+]}
