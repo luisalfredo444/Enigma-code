@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-rio-hirviente.mp4",
+"keywords":["amazonas","hierve","literalmente","90","cocidos","leyenda","giro","2011","ruzo","termómetro","volcán","700","tierra","grietas","enigmas"],
+"lines":[
+{"text":"En la selva del Amazonas hay un río que hierve. Literalmente.","images":["sc/01.png"]},
+{"text":"Sus aguas superan los 90 grados, y los animales que caen dentro… mueren cocidos.","spoken":"Sus aguas superan los noventa grados, y los animales que caen dentro… mueren cocidos.","images":["sc/02.png"]},
+{"text":"Durante años, se creyó que era solo una leyenda que contaban los abuelos.","images":["sc/03.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"En 2011, el geólogo peruano Andrés Ruzo lo encontró en la selva de Perú, y lo midió con su termómetro.","spoken":"En dos mil once, el geólogo peruano Andrés Ruzo lo encontró en la selva de Perú, y lo midió con su termómetro.","images":["sc/05.png"]},
+{"text":"Lo más extraño: no hay ningún volcán activo en más de 700 kilómetros.","spoken":"Lo más extraño: no hay ningún volcán activo en más de setecientos kilómetros.","images":["sc/06.png"]},
+{"text":"El agua de lluvia se filtra muy profundo, se calienta con el calor de la Tierra, y sube hirviendo por las grietas.","images":["sc/07.png"]},
+{"text":"¿Tú te meterías? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
