@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-nieve.mp4",
+"keywords":["nieve","no","blanca","demostrar","hielo","transparente","vidrio","millones","cristales","luz","colores","blancos","azúcar","nubes","giro","azul","roja","glaciares","intensísimo","enigmas"],
+"lines":[
+{"text":"La nieve NO es blanca. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"Cada copo es hielo… y el hielo es transparente, como el vidrio de una ventana.","images":["sc/02.png"]},
+{"text":"Pero la nieve está hecha de millones de cristales, con muchísimas caras que rebotan la luz en todas direcciones.","images":["sc/03.png"]},
+{"text":"Todos los colores salen mezclados, y juntos se ven blancos. Pasa lo mismo con el azúcar, la sal y las nubes.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"Si haces un agujero profundo en la nieve, por dentro se ve azul.","images":["sc/05.png"]},
+{"text":"El hielo se traga un poquito de luz roja… y en los glaciares, ese azul es intensísimo.","images":["sc/07.png"]},
+{"text":"¿Lo sabías? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
