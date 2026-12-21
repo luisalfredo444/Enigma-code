@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-santa-rojo.mp4",
+"keywords":["santa","no","rojo","coca","cola","demostrar","1931","anuncios","revistas","traje","1915","refrescos","giro","sundblom","cara","gordito","sonriente","flaco","duende","enigmas"],
+"lines":[
+{"text":"Santa Claus NO viste de rojo por Coca-Cola. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"Todos dicen que la marca lo pintó de rojo en 1931, para sus anuncios.","spoken":"Todos dicen que la marca lo pintó de rojo en mil novecientos treinta y uno, para sus anuncios.","images":["sc/02.png"]},
+{"text":"Pero en revistas de principios del siglo veinte, Santa ya aparecía con su traje rojo.","images":["sc/03.png"]},
+{"text":"Y en 1915, una marca de refrescos ya lo usaba en sus anuncios… y no era Coca-Cola.","spoken":"Y en mil novecientos quince, una marca de refrescos ya lo usaba en sus anuncios… y no era Coca-Cola.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"Coca-Cola sí cambió algo: el pintor Haddon Sundblom le dio la cara que conoces hoy.","images":["sc/05.png"]},
+{"text":"Gordito, sonriente y con mejillas rosadas. Antes lo dibujaban flaco, serio… ¡y hasta del tamaño de un duende!","images":["sc/07.png"]},
+{"text":"¿Tú lo sabías? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
