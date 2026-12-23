@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-reyes-magos.mp4",
+"keywords":["reyes","magos","no","tres","demostrar","biblia","mateo","nunca","cuántos","sabios","estrellas","regalos","oro","incienso","mirra","giro","melchor","gaspar","baltasar","mosaico","italia","doce","enigmas"],
+"lines":[
+{"text":"Los Reyes Magos NO eran tres. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"En la Biblia, solo el evangelio de Mateo los menciona… y nunca dice cuántos eran.","images":["sc/02.png"]},
+{"text":"Ni siquiera dice que fueran reyes. Los llama magos: sabios que estudiaban las estrellas.","images":["sc/03.png"]},
+{"text":"La idea de que eran tres salió de los regalos: oro, incienso y mirra.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"Sus nombres, Melchor, Gaspar y Baltasar, aparecieron siglos después, en un mosaico en Italia.","images":["sc/05.png"]},
+{"text":"Y en algunas tradiciones de Oriente… ¡eran doce!","images":["sc/07.png"]},
+{"text":"¿Tú lo sabías? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
