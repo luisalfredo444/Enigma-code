@@ -68,6 +68,12 @@ donde siempre aparece la mascota, voz en off grave y una sola palabra en pantall
    ("VIENE ?" sobre fondo morado) como miniatura de todos los Shorts, el canal parecía el
    mismo video repetido y las vistas cayeron. En la línea del giro usa una imagen del propio
    tema (p. ej. la escena de la revelación) y cierra con la última escena del tema.
+   **Miniatura única para YouTube**: la cuenta no está verificada, así que `thumbnailUrl`
+   da error 422. En su lugar crea `miniatura.jpg` (1080x1920, una escena del tema distinta
+   a las de otros videos + texto grande del gancho con Inter-ExtraBold y contorno negro) y
+   súbela a YouTube en una versión `-yt.mp4` con esa imagen encima durante el primer
+   segundo (`overlay=0:0:enable='lt(t,1)'`). Así YouTube puede tomar ese cuadro y el
+   usuario puede elegirlo en Editar → Miniatura. Facebook y TikTok usan el video normal.
 7. **Publicar** (solo si lo piden): Blotato → `blotato_create_presigned_upload_url`, PUT del
    mp4 (`database.blotato.io` permitido), `blotato_create_post` en la cuenta de YouTube
    "Enigma Plus" con título + #shorts, `containsSyntheticMedia: true`,
