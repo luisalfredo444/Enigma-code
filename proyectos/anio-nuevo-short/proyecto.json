@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-anio-nuevo.mp4",
+"keywords":["año","nuevo","no","enero","demostrar","romanos","marzo","marte","guerra","septiembre","diciembre","séptimo","décimo","julio","césar","jano","caras","giro","edad","media","europa","inglaterra","américa","1752","enigmas"],
+"lines":[
+{"text":"El Año Nuevo NO siempre fue el 1 de enero. Y te lo voy a demostrar.","spoken":"El Año Nuevo NO siempre fue el primero de enero. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"Para los antiguos romanos, el año empezaba en marzo, el mes de Marte, el dios de la guerra.","images":["sc/02.png"]},
+{"text":"Por eso septiembre, octubre, noviembre y diciembre significan séptimo, octavo, noveno y décimo.","images":["sc/03.png"]},
+{"text":"Hasta que Julio César, con su nuevo calendario, puso el inicio en enero, el mes de Jano, el dios de dos caras.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"En la Edad Media, muchos países de Europa volvieron a celebrarlo en marzo.","images":["sc/05.png"]},
+{"text":"E Inglaterra y sus colonias en América no lo cambiaron al 1 de enero hasta 1752.","spoken":"E Inglaterra y sus colonias en América no lo cambiaron al primero de enero hasta mil setecientos cincuenta y dos.","images":["sc/07.png"]},
+{"text":"¿Tú lo sabías? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
