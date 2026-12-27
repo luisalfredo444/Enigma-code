@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-uvas.mp4",
+"keywords":["doce","uvas","no","suerte","demostrar","españa","madrid","rica","champán","franceses","puerta","sol","campanadas","burlarse","giro","1909","cosecha","alicante","méxico","latinoamérica","tiempo","enigmas"],
+"lines":[
+{"text":"Las doce uvas de Año Nuevo NO nacieron para la buena suerte. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"La tradición empezó en España, a finales del siglo diecinueve.","images":["sc/02.png"]},
+{"text":"En Madrid, la gente rica celebraba con champán y uvas, copiando a los franceses.","images":["sc/03.png"]},
+{"text":"Y un grupo de madrileños se fue a la Puerta del Sol a comer uvas con las campanadas… para burlarse de ellos.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"En 1909 hubo una cosecha enorme de uvas en Alicante, y los productores las vendieron como las uvas de la suerte.","spoken":"En mil novecientos nueve hubo una cosecha enorme de uvas en Alicante, y los productores las vendieron como las uvas de la suerte.","images":["sc/05.png"]},
+{"text":"La idea pegó tanto, que hoy las comen millones en México y en toda Latinoamérica.","images":["sc/07.png"]},
+{"text":"¿Tú te las comes a tiempo? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
