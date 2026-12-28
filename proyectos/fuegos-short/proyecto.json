@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-detective.mp3","music_volume":0.5,"whoosh":"../../audio/whoosh.mp3","out":"../../short-fuegos.mp4",
+"keywords":["fuegos","artificiales","no","celebrar","demostrar","china","bambú","fuego","estruendo","espíritus","año","nuevo","monstruo","nian","giro","pólvora","alquimistas","elixir","eterna","siempre","31","diciembre","enigmas"],
+"lines":[
+{"text":"Los fuegos artificiales NO se inventaron para celebrar. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"Hace más de 2000 años, en China, la gente echaba cañas de bambú al fuego.","spoken":"Hace más de dos mil años, en China, la gente echaba cañas de bambú al fuego.","images":["sc/02.png"]},
+{"text":"Al calentarse, explotaban con un estruendo… y creían que ese ruido espantaba a los malos espíritus.","images":["sc/03.png"]},
+{"text":"Por eso, en Año Nuevo, llenaban las calles de explosiones para ahuyentar a un monstruo llamado Nian.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"La pólvora la descubrieron alquimistas chinos que buscaban… el elixir de la vida eterna.","images":["sc/05.png"]},
+{"text":"Querían vivir para siempre, y terminaron creando lo que hoy ilumina cada 31 de diciembre.","spoken":"Querían vivir para siempre, y terminaron creando lo que hoy ilumina cada treinta y uno de diciembre.","images":["sc/07.png"]},
+{"text":"¿Tú lo sabías? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
