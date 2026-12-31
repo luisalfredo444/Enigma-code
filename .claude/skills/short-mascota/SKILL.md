@@ -21,6 +21,9 @@ donde siempre aparece la mascota, voz en off grave y una sola palabra en pantall
   - `audio/musica-detective.mp3` ← `download_sound_effect` de
     `epidemic_sound:35846e6d-e5bf-4548-9219-bb2db60de71f` ("Funny Orchestra, Curious, Mysterious", bucle 24 s).
   - `audio/whoosh.mp3` ← `epidemic_sound:ef3da4c3-b32a-4d99-a58a-8c167e50c4f9`.
+  - Alternativa más oscura (usada en brindis-short): `audio/musica-misterio.mp3` ←
+    `epidemic_sound:63101e88-53b8-4e53-a859-c77b4d3ba227` ("Cinematic Underscore, Pulse, Dark, Mysterious", bucle 16 s).
+  - Calidad: genera las imágenes con `resolution: "2k"` (nano_banana_2) para que el zoom no se vea borroso.
   - Para otro ambiente usa `search_sound_effects` (p. ej. "dark suspense loop") y descarga
     solo lo que uses (cada descarga consume cupo). El entorno debe permitir `pdn.epidemicsound.com`.
 

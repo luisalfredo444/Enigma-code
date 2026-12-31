@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-misterio.mp3","music_volume":0.45,"whoosh":"../../audio/whoosh.mp3","out":"../../short-brindis.mp4",
+"keywords":["copas","no","celebrar","demostrar","edad","media","reyes","fuerza","vino","veneno","envenenaba","brindis","alemán","ofrezco","giro","mito","documento","teoría","huele","saborea","escucha","brindar","noche","enigmas"],
+"lines":[
+{"text":"Chocar las copas NO era para celebrar. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"Dicen que en la Edad Media, los reyes chocaban las copas con tanta fuerza que el vino saltaba de una a otra.","images":["sc/02.png"]},
+{"text":"Así, si alguien había puesto veneno… también se envenenaba él.","images":["sc/03.png"]},
+{"text":"Y la palabra brindis viene del alemán, bring dir's, que significa: te lo ofrezco.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"La historia del veneno es un mito: no existe ningún documento antiguo que la pruebe.","images":["sc/06.png"]},
+{"text":"La teoría favorita es otra: el vino se ve, se huele y se saborea… y al chocar las copas, por fin también se escucha.","images":["sc/07.png","sc/08.png"]},
+{"text":"¿Con quién vas a brindar esta noche? Sígueme para más enigmas.","images":["sc/09.png"]}
+]}
