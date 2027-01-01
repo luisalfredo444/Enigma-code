@@ -1,0 +1,12 @@
+{"voice":"voz.mp3","music":"../../audio/musica-campanas.mp3","music_volume":0.45,"whoosh":"../../audio/whoosh.mp3","out":"../../short-rosca.mp4",
+"keywords":["rosca","reyes","no","mexicana","demostrar","roma","invierno","saturnales","pan","haba","rey","fiesta","francia","españa","méxico","giro","muñequito","niño","jesús","herodes","tamales","febrero","candelaria","muñeco","enigmas"],
+"lines":[
+{"text":"La Rosca de Reyes NO es mexicana. Y te lo voy a demostrar.","images":["sc/01.png"]},
+{"text":"Su origen más antiguo está en Roma, en unas fiestas de invierno llamadas Saturnales.","images":["sc/02.png"]},
+{"text":"Horneaban un pan con un haba escondida, y a quien le tocaba, lo nombraban rey de la fiesta.","images":["sc/03.png"]},
+{"text":"Siglos después, la tradición pasó a Francia y a España… y los españoles la trajeron a México.","images":["sc/04.png"]},
+{"text":"Pero aquí viene el giro.","images":["sc/05.png"]},
+{"text":"Aquí, el haba se cambió por un muñequito: el Niño Jesús escondido, como cuando lo ocultaron del rey Herodes.","images":["sc/05.png","sc/06.png"]},
+{"text":"Y al que le sale… le toca pagar los tamales el 2 de febrero, Día de la Candelaria.","spoken":"Y al que le sale… le toca pagar los tamales el dos de febrero, Día de la Candelaria.","images":["sc/07.png"]},
+{"text":"¿A ti te ha salido el muñeco? Sígueme para más enigmas.","images":["sc/08.png"]}
+]}
